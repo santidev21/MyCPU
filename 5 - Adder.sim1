@@ -1,0 +1,263 @@
+<circuit version="1.1.0-SR2" rev="260411" stepSize="1000000" stepsPS="1000000" NLsteps="100000" reaStep="1000000" animate="0" >
+
+<item itemtype="TextComponent" CircId="TextComponent-1" mainComp="false" Show_id="false" Show_Val="false" Pos="-600,-120" rotation="0" hflip="1" vflip="1" label="TextComponent-1" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="5 _px" Border="1 _px" Color="#ffffdc" Opacity="1" Font="Helvetica [Cronyx]" Font_Color="#000080" Font_Size="10 _px" Fixed_Width="false" Text="Medio sumador (HA)" />
+
+<item itemtype="TextComponent" CircId="TextComponent-2" mainComp="false" Show_id="false" Show_Val="false" Pos="-600,-76" rotation="0" hflip="1" vflip="1" label="TextComponent-2" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="5 _px" Border="1 _px" Color="#ffffdc" Opacity="1" Font="Helvetica [Cronyx]" Font_Color="#000080" Font_Size="7 _px" Fixed_Width="false" Text="A + CI = S, y CO es lo que se lleva." />
+
+<item itemtype="Fixed Voltage" CircId="Fixed Voltage-3" mainComp="false" Show_id="true" Show_Val="false" Pos="-576,-4" rotation="0" hflip="1" vflip="1" label="A_a" idLabPos="-57,-9" labelrot="0" valLabPos="-16,20" valLabRot="0" Voltage="5 V" Out="false" />
+
+<item itemtype="Fixed Voltage" CircId="Fixed Voltage-4" mainComp="false" Show_id="true" Show_Val="false" Pos="-576,28" rotation="0" hflip="1" vflip="1" label="CI_a" idLabPos="-64,-9" labelrot="0" valLabPos="-16,20" valLabRot="0" Voltage="5 V" Out="false" />
+
+<item itemtype="Xor Gate" CircId="Xor Gate-5" mainComp="false" Show_id="false" Show_Val="false" Pos="-400,0" rotation="0" hflip="1" vflip="1" label="Xor Gate-5" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Invert_Inputs="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="false" Open_Collector="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="And Gate" CircId="And Gate-6" mainComp="false" Show_id="false" Show_Val="false" Pos="-400,56" rotation="0" hflip="1" vflip="1" label="And Gate-6" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Invert_Inputs="false" Num_Inputs="2" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="false" Open_Collector="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="Node" CircId="Node-7" mainComp="false" Pos="-464,-4" />
+
+<item itemtype="Node" CircId="Node-8" mainComp="false" Pos="-440,28" />
+
+<item itemtype="Probe" CircId="Probe-9" mainComp="false" Show_id="true" Show_Val="false" Pos="-320,-16" rotation="-45" hflip="1" vflip="1" label="S_a" idLabPos="16,0" labelrot="45" valLabPos="-16,20" valLabRot="0" ShowVolt="false" Threshold="2.5 V" />
+
+<item itemtype="Probe" CircId="Probe-10" mainComp="false" Show_id="true" Show_Val="false" Pos="-320,40" rotation="-45" hflip="1" vflip="1" label="CO_a" idLabPos="16,0" labelrot="45" valLabPos="-16,20" valLabRot="0" ShowVolt="false" Threshold="2.5 V" />
+
+<item itemtype="TextComponent" CircId="TextComponent-11" mainComp="false" Show_id="false" Show_Val="false" Pos="-600,140" rotation="0" hflip="1" vflip="1" label="TextComponent-11" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="5 _px" Border="1 _px" Color="#ffffdc" Opacity="1" Font="Helvetica [Cronyx]" Font_Color="#000080" Font_Size="10 _px" Fixed_Width="false" Text="Sumador completo (FA)" />
+
+<item itemtype="TextComponent" CircId="TextComponent-12" mainComp="false" Show_id="false" Show_Val="false" Pos="-600,184" rotation="0" hflip="1" vflip="1" label="TextComponent-12" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="5 _px" Border="1 _px" Color="#ffffdc" Opacity="1" Font="Helvetica [Cronyx]" Font_Color="#000080" Font_Size="7 _px" Fixed_Width="false" Text="A + B + CI. Dos medios sumadores y un OR." />
+
+<item itemtype="Fixed Voltage" CircId="Fixed Voltage-13" mainComp="false" Show_id="true" Show_Val="false" Pos="-576,256" rotation="0" hflip="1" vflip="1" label="A_b" idLabPos="-57,-9" labelrot="0" valLabPos="-16,20" valLabRot="0" Voltage="5 V" Out="false" />
+
+<item itemtype="Fixed Voltage" CircId="Fixed Voltage-14" mainComp="false" Show_id="true" Show_Val="false" Pos="-576,288" rotation="0" hflip="1" vflip="1" label="B_b" idLabPos="-57,-9" labelrot="0" valLabPos="-16,20" valLabRot="0" Voltage="5 V" Out="false" />
+
+<item itemtype="Fixed Voltage" CircId="Fixed Voltage-15" mainComp="false" Show_id="true" Show_Val="false" Pos="-576,328" rotation="0" hflip="1" vflip="1" label="CI_b" idLabPos="-64,-9" labelrot="0" valLabPos="-16,20" valLabRot="0" Voltage="5 V" Out="false" />
+
+<item itemtype="Xor Gate" CircId="Xor Gate-16" mainComp="false" Show_id="false" Show_Val="false" Pos="-440,260" rotation="0" hflip="1" vflip="1" label="Xor Gate-16" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Invert_Inputs="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="false" Open_Collector="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="Xor Gate" CircId="Xor Gate-17" mainComp="false" Show_id="false" Show_Val="false" Pos="-328,264" rotation="0" hflip="1" vflip="1" label="Xor Gate-17" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Invert_Inputs="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="false" Open_Collector="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="And Gate" CircId="And Gate-18" mainComp="false" Show_id="false" Show_Val="false" Pos="-328,324" rotation="0" hflip="1" vflip="1" label="And Gate-18" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Invert_Inputs="false" Num_Inputs="2" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="false" Open_Collector="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="And Gate" CircId="And Gate-19" mainComp="false" Show_id="false" Show_Val="false" Pos="-328,368" rotation="0" hflip="1" vflip="1" label="And Gate-19" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Invert_Inputs="false" Num_Inputs="2" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="false" Open_Collector="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="Or Gate" CircId="Or Gate-20" mainComp="false" Show_id="false" Show_Val="false" Pos="-256,344" rotation="0" hflip="1" vflip="1" label="Or Gate-20" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Invert_Inputs="false" Num_Inputs="2 _Inputs" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="false" Open_Collector="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="Node" CircId="Node-21" mainComp="false" Pos="-512,256" />
+
+<item itemtype="Node" CircId="Node-22" mainComp="false" Pos="-488,288" />
+
+<item itemtype="Node" CircId="Node-23" mainComp="false" Pos="-384,260" />
+
+<item itemtype="Node" CircId="Node-24" mainComp="false" Pos="-368,328" />
+
+<item itemtype="Probe" CircId="Probe-25" mainComp="false" Show_id="true" Show_Val="false" Pos="-184,248" rotation="-45" hflip="1" vflip="1" label="S_b" idLabPos="16,0" labelrot="45" valLabPos="-16,20" valLabRot="0" ShowVolt="false" Threshold="2.5 V" />
+
+<item itemtype="Probe" CircId="Probe-26" mainComp="false" Show_id="true" Show_Val="false" Pos="-184,328" rotation="-45" hflip="1" vflip="1" label="CO_b" idLabPos="16,0" labelrot="45" valLabPos="-16,20" valLabRot="0" ShowVolt="false" Threshold="2.5 V" />
+
+<item itemtype="TextComponent" CircId="TextComponent-27" mainComp="false" Show_id="false" Show_Val="false" Pos="-120,-120" rotation="0" hflip="1" vflip="1" label="TextComponent-27" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="5 _px" Border="1 _px" Color="#ffffdc" Opacity="1" Font="Helvetica [Cronyx]" Font_Color="#000080" Font_Size="10 _px" Fixed_Width="false" Text="Sumador / restador de 4 bits" />
+
+<item itemtype="TextComponent" CircId="TextComponent-28" mainComp="false" Show_id="false" Show_Val="false" Pos="-120,-76" rotation="0" hflip="1" vflip="1" label="TextComponent-28" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="5 _px" Border="1 _px" Color="#ffffdc" Opacity="1" Font="Helvetica [Cronyx]" Font_Color="#000080" Font_Size="7 _px" Fixed_Width="false" Text="SUB=0: A + B.   SUB=1: A - B.&#xa;Restar es invertir B y sumar 1 (complemento a 2).&#xa;Al restar, CO=1 significa que NO quedo negativo." />
+
+<item itemtype="Fixed Voltage" CircId="Fixed Voltage-29" mainComp="false" Show_id="true" Show_Val="false" Pos="-72,32" rotation="0" hflip="1" vflip="1" label="A0_c" idLabPos="-64,-9" labelrot="0" valLabPos="-16,20" valLabRot="0" Voltage="5 V" Out="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-30" mainComp="false" Show_id="false" Show_Val="false" Pos="-40,32" rotation="0" hflip="-1" vflip="1" label="Tunnel-30" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="A0_c" IsBus="false" />
+
+<item itemtype="Fixed Voltage" CircId="Fixed Voltage-31" mainComp="false" Show_id="true" Show_Val="false" Pos="-72,56" rotation="0" hflip="1" vflip="1" label="A1_c" idLabPos="-64,-9" labelrot="0" valLabPos="-16,20" valLabRot="0" Voltage="5 V" Out="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-32" mainComp="false" Show_id="false" Show_Val="false" Pos="-40,56" rotation="0" hflip="-1" vflip="1" label="Tunnel-32" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="A1_c" IsBus="false" />
+
+<item itemtype="Fixed Voltage" CircId="Fixed Voltage-33" mainComp="false" Show_id="true" Show_Val="false" Pos="-72,80" rotation="0" hflip="1" vflip="1" label="A2_c" idLabPos="-64,-9" labelrot="0" valLabPos="-16,20" valLabRot="0" Voltage="5 V" Out="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-34" mainComp="false" Show_id="false" Show_Val="false" Pos="-40,80" rotation="0" hflip="-1" vflip="1" label="Tunnel-34" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="A2_c" IsBus="false" />
+
+<item itemtype="Fixed Voltage" CircId="Fixed Voltage-35" mainComp="false" Show_id="true" Show_Val="false" Pos="-72,104" rotation="0" hflip="1" vflip="1" label="A3_c" idLabPos="-64,-9" labelrot="0" valLabPos="-16,20" valLabRot="0" Voltage="5 V" Out="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-36" mainComp="false" Show_id="false" Show_Val="false" Pos="-40,104" rotation="0" hflip="-1" vflip="1" label="Tunnel-36" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="A3_c" IsBus="false" />
+
+<item itemtype="Fixed Voltage" CircId="Fixed Voltage-37" mainComp="false" Show_id="true" Show_Val="false" Pos="-72,128" rotation="0" hflip="1" vflip="1" label="B0_c" idLabPos="-64,-9" labelrot="0" valLabPos="-16,20" valLabRot="0" Voltage="5 V" Out="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-38" mainComp="false" Show_id="false" Show_Val="false" Pos="-40,128" rotation="0" hflip="-1" vflip="1" label="Tunnel-38" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="B0_c" IsBus="false" />
+
+<item itemtype="Fixed Voltage" CircId="Fixed Voltage-39" mainComp="false" Show_id="true" Show_Val="false" Pos="-72,152" rotation="0" hflip="1" vflip="1" label="B1_c" idLabPos="-64,-9" labelrot="0" valLabPos="-16,20" valLabRot="0" Voltage="5 V" Out="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-40" mainComp="false" Show_id="false" Show_Val="false" Pos="-40,152" rotation="0" hflip="-1" vflip="1" label="Tunnel-40" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="B1_c" IsBus="false" />
+
+<item itemtype="Fixed Voltage" CircId="Fixed Voltage-41" mainComp="false" Show_id="true" Show_Val="false" Pos="-72,176" rotation="0" hflip="1" vflip="1" label="B2_c" idLabPos="-64,-9" labelrot="0" valLabPos="-16,20" valLabRot="0" Voltage="5 V" Out="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-42" mainComp="false" Show_id="false" Show_Val="false" Pos="-40,176" rotation="0" hflip="-1" vflip="1" label="Tunnel-42" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="B2_c" IsBus="false" />
+
+<item itemtype="Fixed Voltage" CircId="Fixed Voltage-43" mainComp="false" Show_id="true" Show_Val="false" Pos="-72,200" rotation="0" hflip="1" vflip="1" label="B3_c" idLabPos="-64,-9" labelrot="0" valLabPos="-16,20" valLabRot="0" Voltage="5 V" Out="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-44" mainComp="false" Show_id="false" Show_Val="false" Pos="-40,200" rotation="0" hflip="-1" vflip="1" label="Tunnel-44" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="B3_c" IsBus="false" />
+
+<item itemtype="Fixed Voltage" CircId="Fixed Voltage-45" mainComp="false" Show_id="true" Show_Val="false" Pos="-72,224" rotation="0" hflip="1" vflip="1" label="SUB_c" idLabPos="-71,-9" labelrot="0" valLabPos="-16,20" valLabRot="0" Voltage="5 V" Out="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-46" mainComp="false" Show_id="false" Show_Val="false" Pos="-40,224" rotation="0" hflip="-1" vflip="1" label="Tunnel-46" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="SUB_c" IsBus="false" />
+
+<item itemtype="Subcircuit" CircId="FA-47" mainComp="false" Show_id="true" Show_Val="false" Pos="256,40" rotation="0" hflip="1" vflip="1" label="FA0" idLabPos="28,-20" labelrot="0" valLabPos="-16,20" valLabRot="0"  />
+
+<item itemtype="Xor Gate" CircId="Xor Gate-48" mainComp="false" Show_id="false" Show_Val="false" Pos="184,56" rotation="0" hflip="1" vflip="1" label="Xor Gate-48" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Invert_Inputs="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="false" Open_Collector="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="Tunnel" CircId="Tunnel-49" mainComp="false" Show_id="false" Show_Val="false" Pos="152,52" rotation="0" hflip="1" vflip="1" label="Tunnel-49" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="B0_c" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-50" mainComp="false" Show_id="false" Show_Val="false" Pos="152,60" rotation="0" hflip="1" vflip="1" label="Tunnel-50" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="SUB_c" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-51" mainComp="false" Show_id="false" Show_Val="false" Pos="200,36" rotation="0" hflip="1" vflip="1" label="Tunnel-51" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="A0_c" IsBus="false" />
+
+<item itemtype="Probe" CircId="Probe-52" mainComp="false" Show_id="true" Show_Val="false" Pos="384,32" rotation="-45" hflip="1" vflip="1" label="S0_c" idLabPos="16,0" labelrot="45" valLabPos="-16,20" valLabRot="0" ShowVolt="false" Threshold="2.5 V" />
+
+<item itemtype="Tunnel" CircId="Tunnel-53" mainComp="false" Show_id="false" Show_Val="false" Pos="272,16" rotation="0" hflip="1" vflip="1" label="Tunnel-53" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="SUB_c" IsBus="false" />
+
+<item itemtype="Subcircuit" CircId="FA-54" mainComp="false" Show_id="true" Show_Val="false" Pos="256,120" rotation="0" hflip="1" vflip="1" label="FA1" idLabPos="28,-20" labelrot="0" valLabPos="-16,20" valLabRot="0"  />
+
+<item itemtype="Xor Gate" CircId="Xor Gate-55" mainComp="false" Show_id="false" Show_Val="false" Pos="184,136" rotation="0" hflip="1" vflip="1" label="Xor Gate-55" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Invert_Inputs="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="false" Open_Collector="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="Tunnel" CircId="Tunnel-56" mainComp="false" Show_id="false" Show_Val="false" Pos="152,132" rotation="0" hflip="1" vflip="1" label="Tunnel-56" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="B1_c" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-57" mainComp="false" Show_id="false" Show_Val="false" Pos="152,140" rotation="0" hflip="1" vflip="1" label="Tunnel-57" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="SUB_c" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-58" mainComp="false" Show_id="false" Show_Val="false" Pos="200,116" rotation="0" hflip="1" vflip="1" label="Tunnel-58" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="A1_c" IsBus="false" />
+
+<item itemtype="Probe" CircId="Probe-59" mainComp="false" Show_id="true" Show_Val="false" Pos="384,112" rotation="-45" hflip="1" vflip="1" label="S1_c" idLabPos="16,0" labelrot="45" valLabPos="-16,20" valLabRot="0" ShowVolt="false" Threshold="2.5 V" />
+
+<item itemtype="Subcircuit" CircId="FA-60" mainComp="false" Show_id="true" Show_Val="false" Pos="256,200" rotation="0" hflip="1" vflip="1" label="FA2" idLabPos="28,-20" labelrot="0" valLabPos="-16,20" valLabRot="0"  />
+
+<item itemtype="Xor Gate" CircId="Xor Gate-61" mainComp="false" Show_id="false" Show_Val="false" Pos="184,216" rotation="0" hflip="1" vflip="1" label="Xor Gate-61" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Invert_Inputs="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="false" Open_Collector="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="Tunnel" CircId="Tunnel-62" mainComp="false" Show_id="false" Show_Val="false" Pos="152,212" rotation="0" hflip="1" vflip="1" label="Tunnel-62" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="B2_c" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-63" mainComp="false" Show_id="false" Show_Val="false" Pos="152,220" rotation="0" hflip="1" vflip="1" label="Tunnel-63" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="SUB_c" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-64" mainComp="false" Show_id="false" Show_Val="false" Pos="200,196" rotation="0" hflip="1" vflip="1" label="Tunnel-64" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="A2_c" IsBus="false" />
+
+<item itemtype="Probe" CircId="Probe-65" mainComp="false" Show_id="true" Show_Val="false" Pos="384,192" rotation="-45" hflip="1" vflip="1" label="S2_c" idLabPos="16,0" labelrot="45" valLabPos="-16,20" valLabRot="0" ShowVolt="false" Threshold="2.5 V" />
+
+<item itemtype="Subcircuit" CircId="FA-66" mainComp="false" Show_id="true" Show_Val="false" Pos="256,280" rotation="0" hflip="1" vflip="1" label="FA3" idLabPos="28,-20" labelrot="0" valLabPos="-16,20" valLabRot="0"  />
+
+<item itemtype="Xor Gate" CircId="Xor Gate-67" mainComp="false" Show_id="false" Show_Val="false" Pos="184,296" rotation="0" hflip="1" vflip="1" label="Xor Gate-67" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Invert_Inputs="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="false" Open_Collector="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="Tunnel" CircId="Tunnel-68" mainComp="false" Show_id="false" Show_Val="false" Pos="152,292" rotation="0" hflip="1" vflip="1" label="Tunnel-68" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="B3_c" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-69" mainComp="false" Show_id="false" Show_Val="false" Pos="152,300" rotation="0" hflip="1" vflip="1" label="Tunnel-69" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="SUB_c" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-70" mainComp="false" Show_id="false" Show_Val="false" Pos="200,276" rotation="0" hflip="1" vflip="1" label="Tunnel-70" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="A3_c" IsBus="false" />
+
+<item itemtype="Probe" CircId="Probe-71" mainComp="false" Show_id="true" Show_Val="false" Pos="384,272" rotation="-45" hflip="1" vflip="1" label="S3_c" idLabPos="16,0" labelrot="45" valLabPos="-16,20" valLabRot="0" ShowVolt="false" Threshold="2.5 V" />
+
+<item itemtype="Probe" CircId="Probe-72" mainComp="false" Show_id="true" Show_Val="false" Pos="384,328" rotation="-45" hflip="1" vflip="1" label="CO_c" idLabPos="16,0" labelrot="45" valLabPos="-16,20" valLabRot="0" ShowVolt="false" Threshold="2.5 V" />
+
+<item itemtype="Connector" uid="Connector-1" startpinid="Fixed Voltage-3-outnod" endpinid="Node-7-2" pointList="-560,-4,-464,-4" />
+
+<item itemtype="Connector" uid="Connector-2" startpinid="Node-7-1" endpinid="Xor Gate-5-in0" pointList="-464,-4,-416,-4" />
+
+<item itemtype="Connector" uid="Connector-3" startpinid="Node-7-0" endpinid="And Gate-6-in0" pointList="-464,-4,-464,52,-416,52" />
+
+<item itemtype="Connector" uid="Connector-4" startpinid="Fixed Voltage-4-outnod" endpinid="Node-8-2" pointList="-560,28,-440,28" />
+
+<item itemtype="Connector" uid="Connector-5" startpinid="Node-8-1" endpinid="Xor Gate-5-in1" pointList="-440,28,-440,4,-416,4" />
+
+<item itemtype="Connector" uid="Connector-6" startpinid="Node-8-0" endpinid="And Gate-6-in1" pointList="-440,28,-440,60,-416,60" />
+
+<item itemtype="Connector" uid="Connector-7" startpinid="Xor Gate-5-out" endpinid="Probe-9-inpin" pointList="-384,0,-336,0" />
+
+<item itemtype="Connector" uid="Connector-8" startpinid="And Gate-6-out" endpinid="Probe-10-inpin" pointList="-384,56,-336,56" />
+
+<item itemtype="Connector" uid="Connector-9" startpinid="Fixed Voltage-13-outnod" endpinid="Node-21-2" pointList="-560,256,-512,256" />
+
+<item itemtype="Connector" uid="Connector-10" startpinid="Node-21-1" endpinid="Xor Gate-16-in0" pointList="-512,256,-456,256" />
+
+<item itemtype="Connector" uid="Connector-11" startpinid="Node-21-0" endpinid="And Gate-19-in0" pointList="-512,256,-512,364,-344,364" />
+
+<item itemtype="Connector" uid="Connector-12" startpinid="Fixed Voltage-14-outnod" endpinid="Node-22-2" pointList="-560,288,-488,288" />
+
+<item itemtype="Connector" uid="Connector-13" startpinid="Node-22-1" endpinid="And Gate-19-in1" pointList="-488,288,-488,372,-344,372" />
+
+<item itemtype="Connector" uid="Connector-14" startpinid="Node-22-0" endpinid="Xor Gate-16-in1" pointList="-488,288,-488,264,-456,264" />
+
+<item itemtype="Connector" uid="Connector-15" startpinid="Xor Gate-16-out" endpinid="Node-23-2" pointList="-424,260,-384,260" />
+
+<item itemtype="Connector" uid="Connector-16" startpinid="Node-23-1" endpinid="Xor Gate-17-in0" pointList="-384,260,-344,260" />
+
+<item itemtype="Connector" uid="Connector-17" startpinid="Node-23-0" endpinid="And Gate-18-in0" pointList="-384,260,-384,320,-344,320" />
+
+<item itemtype="Connector" uid="Connector-18" startpinid="Fixed Voltage-15-outnod" endpinid="Node-24-2" pointList="-560,328,-368,328" />
+
+<item itemtype="Connector" uid="Connector-19" startpinid="Node-24-1" endpinid="And Gate-18-in1" pointList="-368,328,-344,328" />
+
+<item itemtype="Connector" uid="Connector-20" startpinid="Node-24-0" endpinid="Xor Gate-17-in1" pointList="-368,328,-368,268,-344,268" />
+
+<item itemtype="Connector" uid="Connector-21" startpinid="And Gate-18-out" endpinid="Or Gate-20-in0" pointList="-312,324,-292,324,-292,340,-272,340" />
+
+<item itemtype="Connector" uid="Connector-22" startpinid="And Gate-19-out" endpinid="Or Gate-20-in1" pointList="-312,368,-292,368,-292,348,-272,348" />
+
+<item itemtype="Connector" uid="Connector-23" startpinid="Xor Gate-17-out" endpinid="Probe-25-inpin" pointList="-312,264,-200,264" />
+
+<item itemtype="Connector" uid="Connector-24" startpinid="Or Gate-20-out" endpinid="Probe-26-inpin" pointList="-240,344,-200,344" />
+
+<item itemtype="Connector" uid="Connector-25" startpinid="Fixed Voltage-29-outnod" endpinid="Tunnel-30-pin" pointList="-56,32,-40,32" />
+
+<item itemtype="Connector" uid="Connector-26" startpinid="Fixed Voltage-31-outnod" endpinid="Tunnel-32-pin" pointList="-56,56,-40,56" />
+
+<item itemtype="Connector" uid="Connector-27" startpinid="Fixed Voltage-33-outnod" endpinid="Tunnel-34-pin" pointList="-56,80,-40,80" />
+
+<item itemtype="Connector" uid="Connector-28" startpinid="Fixed Voltage-35-outnod" endpinid="Tunnel-36-pin" pointList="-56,104,-40,104" />
+
+<item itemtype="Connector" uid="Connector-29" startpinid="Fixed Voltage-37-outnod" endpinid="Tunnel-38-pin" pointList="-56,128,-40,128" />
+
+<item itemtype="Connector" uid="Connector-30" startpinid="Fixed Voltage-39-outnod" endpinid="Tunnel-40-pin" pointList="-56,152,-40,152" />
+
+<item itemtype="Connector" uid="Connector-31" startpinid="Fixed Voltage-41-outnod" endpinid="Tunnel-42-pin" pointList="-56,176,-40,176" />
+
+<item itemtype="Connector" uid="Connector-32" startpinid="Fixed Voltage-43-outnod" endpinid="Tunnel-44-pin" pointList="-56,200,-40,200" />
+
+<item itemtype="Connector" uid="Connector-33" startpinid="Fixed Voltage-45-outnod" endpinid="Tunnel-46-pin" pointList="-56,224,-40,224" />
+
+<item itemtype="Connector" uid="Connector-34" startpinid="Xor Gate-48-out" endpinid="FA-47-B" pointList="200,56,248,56" />
+
+<item itemtype="Connector" uid="Connector-35" startpinid="Xor Gate-48-in0" endpinid="Tunnel-49-pin" pointList="168,52,152,52" />
+
+<item itemtype="Connector" uid="Connector-36" startpinid="Xor Gate-48-in1" endpinid="Tunnel-50-pin" pointList="168,60,152,60" />
+
+<item itemtype="Connector" uid="Connector-37" startpinid="FA-47-A" endpinid="Tunnel-51-pin" pointList="248,48,216,48,216,36,200,36" />
+
+<item itemtype="Connector" uid="Connector-38" startpinid="FA-47-S" endpinid="Probe-52-inpin" pointList="312,48,368,48" />
+
+<item itemtype="Connector" uid="Connector-39" startpinid="FA-47-CI" endpinid="Tunnel-53-pin" pointList="280,32,280,16,272,16" />
+
+<item itemtype="Connector" uid="Connector-40" startpinid="Xor Gate-55-out" endpinid="FA-54-B" pointList="200,136,248,136" />
+
+<item itemtype="Connector" uid="Connector-41" startpinid="Xor Gate-55-in0" endpinid="Tunnel-56-pin" pointList="168,132,152,132" />
+
+<item itemtype="Connector" uid="Connector-42" startpinid="Xor Gate-55-in1" endpinid="Tunnel-57-pin" pointList="168,140,152,140" />
+
+<item itemtype="Connector" uid="Connector-43" startpinid="FA-54-A" endpinid="Tunnel-58-pin" pointList="248,128,216,128,216,116,200,116" />
+
+<item itemtype="Connector" uid="Connector-44" startpinid="FA-54-S" endpinid="Probe-59-inpin" pointList="312,128,368,128" />
+
+<item itemtype="Connector" uid="Connector-45" startpinid="FA-47-CO" endpinid="FA-54-CI" pointList="280,88,280,112" />
+
+<item itemtype="Connector" uid="Connector-46" startpinid="Xor Gate-61-out" endpinid="FA-60-B" pointList="200,216,248,216" />
+
+<item itemtype="Connector" uid="Connector-47" startpinid="Xor Gate-61-in0" endpinid="Tunnel-62-pin" pointList="168,212,152,212" />
+
+<item itemtype="Connector" uid="Connector-48" startpinid="Xor Gate-61-in1" endpinid="Tunnel-63-pin" pointList="168,220,152,220" />
+
+<item itemtype="Connector" uid="Connector-49" startpinid="FA-60-A" endpinid="Tunnel-64-pin" pointList="248,208,216,208,216,196,200,196" />
+
+<item itemtype="Connector" uid="Connector-50" startpinid="FA-60-S" endpinid="Probe-65-inpin" pointList="312,208,368,208" />
+
+<item itemtype="Connector" uid="Connector-51" startpinid="FA-54-CO" endpinid="FA-60-CI" pointList="280,168,280,192" />
+
+<item itemtype="Connector" uid="Connector-52" startpinid="Xor Gate-67-out" endpinid="FA-66-B" pointList="200,296,248,296" />
+
+<item itemtype="Connector" uid="Connector-53" startpinid="Xor Gate-67-in0" endpinid="Tunnel-68-pin" pointList="168,292,152,292" />
+
+<item itemtype="Connector" uid="Connector-54" startpinid="Xor Gate-67-in1" endpinid="Tunnel-69-pin" pointList="168,300,152,300" />
+
+<item itemtype="Connector" uid="Connector-55" startpinid="FA-66-A" endpinid="Tunnel-70-pin" pointList="248,288,216,288,216,276,200,276" />
+
+<item itemtype="Connector" uid="Connector-56" startpinid="FA-66-S" endpinid="Probe-71-inpin" pointList="312,288,368,288" />
+
+<item itemtype="Connector" uid="Connector-57" startpinid="FA-60-CO" endpinid="FA-66-CI" pointList="280,248,280,272" />
+
+<item itemtype="Connector" uid="Connector-58" startpinid="FA-66-CO" endpinid="Probe-72-inpin" pointList="280,328,280,344,368,344" />
+
+</circuit>

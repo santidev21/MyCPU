@@ -1,0 +1,107 @@
+<circuit version="1.1.0-SR2" rev="260411" stepSize="1000000" stepsPS="1000000" NLsteps="100000" reaStep="1000000" animate="0" >
+
+<item itemtype="Subcircuit" CircId="FA-1" mainComp="false" Show_id="true" Show_Val="false" Pos="96,0" rotation="0" hflip="1" vflip="1" label="FA0" idLabPos="28,-20" labelrot="0" valLabPos="-16,20" valLabRot="0"  />
+
+<item itemtype="Xor Gate" CircId="Xor Gate-2" mainComp="false" Show_id="false" Show_Val="false" Pos="24,16" rotation="0" hflip="1" vflip="1" label="Xor Gate-2" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Invert_Inputs="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="false" Open_Collector="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="Tunnel" CircId="Tunnel-3" mainComp="false" Show_id="false" Show_Val="false" Pos="-8,12" rotation="0" hflip="1" vflip="1" label="Tunnel-3" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="B0" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-4" mainComp="false" Show_id="false" Show_Val="false" Pos="-8,20" rotation="0" hflip="1" vflip="1" label="Tunnel-4" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="SUB" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-5" mainComp="false" Show_id="false" Show_Val="false" Pos="40,-4" rotation="0" hflip="1" vflip="1" label="Tunnel-5" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="A0" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-6" mainComp="false" Show_id="false" Show_Val="false" Pos="208,8" rotation="0" hflip="-1" vflip="1" label="Tunnel-6" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="S0" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-7" mainComp="false" Show_id="false" Show_Val="false" Pos="112,-24" rotation="0" hflip="1" vflip="1" label="Tunnel-7" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="SUB" IsBus="false" />
+
+<item itemtype="Subcircuit" CircId="FA-8" mainComp="false" Show_id="true" Show_Val="false" Pos="96,80" rotation="0" hflip="1" vflip="1" label="FA1" idLabPos="28,-20" labelrot="0" valLabPos="-16,20" valLabRot="0"  />
+
+<item itemtype="Xor Gate" CircId="Xor Gate-9" mainComp="false" Show_id="false" Show_Val="false" Pos="24,96" rotation="0" hflip="1" vflip="1" label="Xor Gate-9" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Invert_Inputs="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="false" Open_Collector="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="Tunnel" CircId="Tunnel-10" mainComp="false" Show_id="false" Show_Val="false" Pos="-8,92" rotation="0" hflip="1" vflip="1" label="Tunnel-10" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="B1" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-11" mainComp="false" Show_id="false" Show_Val="false" Pos="-8,100" rotation="0" hflip="1" vflip="1" label="Tunnel-11" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="SUB" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-12" mainComp="false" Show_id="false" Show_Val="false" Pos="40,76" rotation="0" hflip="1" vflip="1" label="Tunnel-12" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="A1" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-13" mainComp="false" Show_id="false" Show_Val="false" Pos="208,88" rotation="0" hflip="-1" vflip="1" label="Tunnel-13" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="S1" IsBus="false" />
+
+<item itemtype="Subcircuit" CircId="FA-14" mainComp="false" Show_id="true" Show_Val="false" Pos="96,160" rotation="0" hflip="1" vflip="1" label="FA2" idLabPos="28,-20" labelrot="0" valLabPos="-16,20" valLabRot="0"  />
+
+<item itemtype="Xor Gate" CircId="Xor Gate-15" mainComp="false" Show_id="false" Show_Val="false" Pos="24,176" rotation="0" hflip="1" vflip="1" label="Xor Gate-15" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Invert_Inputs="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="false" Open_Collector="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="Tunnel" CircId="Tunnel-16" mainComp="false" Show_id="false" Show_Val="false" Pos="-8,172" rotation="0" hflip="1" vflip="1" label="Tunnel-16" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="B2" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-17" mainComp="false" Show_id="false" Show_Val="false" Pos="-8,180" rotation="0" hflip="1" vflip="1" label="Tunnel-17" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="SUB" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-18" mainComp="false" Show_id="false" Show_Val="false" Pos="40,156" rotation="0" hflip="1" vflip="1" label="Tunnel-18" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="A2" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-19" mainComp="false" Show_id="false" Show_Val="false" Pos="208,168" rotation="0" hflip="-1" vflip="1" label="Tunnel-19" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="S2" IsBus="false" />
+
+<item itemtype="Subcircuit" CircId="FA-20" mainComp="false" Show_id="true" Show_Val="false" Pos="96,240" rotation="0" hflip="1" vflip="1" label="FA3" idLabPos="28,-20" labelrot="0" valLabPos="-16,20" valLabRot="0"  />
+
+<item itemtype="Xor Gate" CircId="Xor Gate-21" mainComp="false" Show_id="false" Show_Val="false" Pos="24,256" rotation="0" hflip="1" vflip="1" label="Xor Gate-21" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Invert_Inputs="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="false" Open_Collector="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="Tunnel" CircId="Tunnel-22" mainComp="false" Show_id="false" Show_Val="false" Pos="-8,252" rotation="0" hflip="1" vflip="1" label="Tunnel-22" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="B3" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-23" mainComp="false" Show_id="false" Show_Val="false" Pos="-8,260" rotation="0" hflip="1" vflip="1" label="Tunnel-23" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="SUB" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-24" mainComp="false" Show_id="false" Show_Val="false" Pos="40,236" rotation="0" hflip="1" vflip="1" label="Tunnel-24" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="A3" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-25" mainComp="false" Show_id="false" Show_Val="false" Pos="208,248" rotation="0" hflip="-1" vflip="1" label="Tunnel-25" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="S3" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-26" mainComp="false" Show_id="false" Show_Val="false" Pos="208,304" rotation="0" hflip="-1" vflip="1" label="Tunnel-26" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="CO" IsBus="false" />
+
+<item itemtype="Package" CircId="SUMRES-27" mainComp="false" Show_id="false" Show_Val="false" Pos="-520,-120" rotation="0" hflip="1" vflip="1" label="SUMRES" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" SubcType="None" Width="6" Height="10" Name="SUMRES" Package_File="SUMRES_LS.package" Background="" Logic_Symbol="true" />
+
+<item itemtype="Connector" uid="Connector-1" startpinid="Xor Gate-2-out" endpinid="FA-1-B" pointList="40,16,88,16" />
+
+<item itemtype="Connector" uid="Connector-2" startpinid="Xor Gate-2-in0" endpinid="Tunnel-3-pin" pointList="8,12,-8,12" />
+
+<item itemtype="Connector" uid="Connector-3" startpinid="Xor Gate-2-in1" endpinid="Tunnel-4-pin" pointList="8,20,-8,20" />
+
+<item itemtype="Connector" uid="Connector-4" startpinid="FA-1-A" endpinid="Tunnel-5-pin" pointList="88,8,56,8,56,-4,40,-4" />
+
+<item itemtype="Connector" uid="Connector-5" startpinid="FA-1-S" endpinid="Tunnel-6-pin" pointList="152,8,208,8" />
+
+<item itemtype="Connector" uid="Connector-6" startpinid="FA-1-CI" endpinid="Tunnel-7-pin" pointList="120,-8,120,-24,112,-24" />
+
+<item itemtype="Connector" uid="Connector-7" startpinid="Xor Gate-9-out" endpinid="FA-8-B" pointList="40,96,88,96" />
+
+<item itemtype="Connector" uid="Connector-8" startpinid="Xor Gate-9-in0" endpinid="Tunnel-10-pin" pointList="8,92,-8,92" />
+
+<item itemtype="Connector" uid="Connector-9" startpinid="Xor Gate-9-in1" endpinid="Tunnel-11-pin" pointList="8,100,-8,100" />
+
+<item itemtype="Connector" uid="Connector-10" startpinid="FA-8-A" endpinid="Tunnel-12-pin" pointList="88,88,56,88,56,76,40,76" />
+
+<item itemtype="Connector" uid="Connector-11" startpinid="FA-8-S" endpinid="Tunnel-13-pin" pointList="152,88,208,88" />
+
+<item itemtype="Connector" uid="Connector-12" startpinid="FA-1-CO" endpinid="FA-8-CI" pointList="120,48,120,72" />
+
+<item itemtype="Connector" uid="Connector-13" startpinid="Xor Gate-15-out" endpinid="FA-14-B" pointList="40,176,88,176" />
+
+<item itemtype="Connector" uid="Connector-14" startpinid="Xor Gate-15-in0" endpinid="Tunnel-16-pin" pointList="8,172,-8,172" />
+
+<item itemtype="Connector" uid="Connector-15" startpinid="Xor Gate-15-in1" endpinid="Tunnel-17-pin" pointList="8,180,-8,180" />
+
+<item itemtype="Connector" uid="Connector-16" startpinid="FA-14-A" endpinid="Tunnel-18-pin" pointList="88,168,56,168,56,156,40,156" />
+
+<item itemtype="Connector" uid="Connector-17" startpinid="FA-14-S" endpinid="Tunnel-19-pin" pointList="152,168,208,168" />
+
+<item itemtype="Connector" uid="Connector-18" startpinid="FA-8-CO" endpinid="FA-14-CI" pointList="120,128,120,152" />
+
+<item itemtype="Connector" uid="Connector-19" startpinid="Xor Gate-21-out" endpinid="FA-20-B" pointList="40,256,88,256" />
+
+<item itemtype="Connector" uid="Connector-20" startpinid="Xor Gate-21-in0" endpinid="Tunnel-22-pin" pointList="8,252,-8,252" />
+
+<item itemtype="Connector" uid="Connector-21" startpinid="Xor Gate-21-in1" endpinid="Tunnel-23-pin" pointList="8,260,-8,260" />
+
+<item itemtype="Connector" uid="Connector-22" startpinid="FA-20-A" endpinid="Tunnel-24-pin" pointList="88,248,56,248,56,236,40,236" />
+
+<item itemtype="Connector" uid="Connector-23" startpinid="FA-20-S" endpinid="Tunnel-25-pin" pointList="152,248,208,248" />
+
+<item itemtype="Connector" uid="Connector-24" startpinid="FA-14-CO" endpinid="FA-20-CI" pointList="120,208,120,232" />
+
+<item itemtype="Connector" uid="Connector-25" startpinid="FA-20-CO" endpinid="Tunnel-26-pin" pointList="120,288,120,304,208,304" />
+
+</circuit>

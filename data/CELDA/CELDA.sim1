@@ -1,0 +1,53 @@
+<circuit version="1.1.0-SR2" rev="260411" stepSize="1000000" stepsPS="1000000" NLsteps="100000" reaStep="1000000" animate="0" >
+
+<item itemtype="Tunnel" CircId="Tunnel-1" mainComp="false" Show_id="false" Show_Val="false" Pos="-160,-4" rotation="0" hflip="1" vflip="1" label="Tunnel-1" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="D" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-2" mainComp="false" Show_id="false" Show_Val="false" Pos="-160,28" rotation="0" hflip="1" vflip="1" label="Tunnel-2" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="WE" IsBus="false" />
+
+<item itemtype="And Gate" CircId="And Gate-3" mainComp="false" Show_id="false" Show_Val="false" Pos="0,0" rotation="0" hflip="1" vflip="1" label="And Gate-3" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Invert_Inputs="false" Num_Inputs="2" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="true" Open_Collector="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="And Gate" CircId="And Gate-4" mainComp="false" Show_id="false" Show_Val="false" Pos="0,56" rotation="0" hflip="1" vflip="1" label="And Gate-4" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Invert_Inputs="false" Num_Inputs="2" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="true" Open_Collector="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="And Gate" CircId="And Gate-5" mainComp="false" Show_id="false" Show_Val="false" Pos="88,4" rotation="0" hflip="1" vflip="1" label="And Gate-5" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Invert_Inputs="false" Num_Inputs="2" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="true" Inverted="true" Open_Collector="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="And Gate" CircId="And Gate-6" mainComp="false" Show_id="false" Show_Val="false" Pos="88,60" rotation="0" hflip="1" vflip="1" label="And Gate-6" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Invert_Inputs="false" Num_Inputs="2" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="true" Open_Collector="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="Buffer" CircId="Buffer-7" mainComp="false" Show_id="false" Show_Val="false" Pos="-64,60" rotation="0" hflip="1" vflip="1" label="Buffer-7" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Invert_Inputs="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="true" Open_Collector="false" Tristate="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="Node" CircId="Node-8" mainComp="false" Pos="-144,-4" />
+
+<item itemtype="Node" CircId="Node-9" mainComp="false" Pos="-32,28" />
+
+<item itemtype="Tunnel" CircId="Tunnel-10" mainComp="false" Show_id="false" Show_Val="false" Pos="160,4" rotation="0" hflip="-1" vflip="1" label="Tunnel-10" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="Q" IsBus="false" />
+
+<item itemtype="Node" CircId="Node-11" mainComp="false" Pos="120,4" />
+
+<item itemtype="Package" CircId="CELDA-12" mainComp="false" Show_id="false" Show_Val="false" Pos="-520,-120" rotation="0" hflip="1" vflip="1" label="CELDA" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" SubcType="None" Width="5" Height="3" Name="CELDA" Package_File="CELDA_LS.package" Background="" Logic_Symbol="true" />
+
+<item itemtype="Connector" uid="Connector-1" startpinid="And Gate-3-out" endpinid="And Gate-5-in0" pointList="16,0,72,0" />
+
+<item itemtype="Connector" uid="Connector-2" startpinid="And Gate-4-out" endpinid="And Gate-6-in0" pointList="16,56,72,56" />
+
+<item itemtype="Connector" uid="Connector-3" startpinid="Tunnel-1-pin" endpinid="Node-8-2" pointList="-160,-4,-144,-4" />
+
+<item itemtype="Connector" uid="Connector-4" startpinid="Node-8-1" endpinid="And Gate-3-in0" pointList="-144,-4,-16,-4" />
+
+<item itemtype="Connector" uid="Connector-5" startpinid="Node-8-0" endpinid="Buffer-7-in0" pointList="-144,-4,-144,60,-80,60" />
+
+<item itemtype="Connector" uid="Connector-6" startpinid="Buffer-7-out" endpinid="And Gate-4-in1" pointList="-48,60,-16,60" />
+
+<item itemtype="Connector" uid="Connector-7" startpinid="Tunnel-2-pin" endpinid="Node-9-2" pointList="-160,28,-32,28" />
+
+<item itemtype="Connector" uid="Connector-8" startpinid="Node-9-1" endpinid="And Gate-3-in1" pointList="-32,28,-32,4,-16,4" />
+
+<item itemtype="Connector" uid="Connector-9" startpinid="Node-9-0" endpinid="And Gate-4-in0" pointList="-32,28,-32,52,-16,52" />
+
+<item itemtype="Connector" uid="Connector-10" startpinid="And Gate-5-out" endpinid="Node-11-2" pointList="104,4,120,4" />
+
+<item itemtype="Connector" uid="Connector-11" startpinid="Node-11-1" endpinid="Tunnel-10-pin" pointList="120,4,160,4" />
+
+<item itemtype="Connector" uid="Connector-12" startpinid="Node-11-0" endpinid="And Gate-6-in1" pointList="120,4,120,28,60,28,60,64,72,64" />
+
+<item itemtype="Connector" uid="Connector-13" startpinid="And Gate-6-out" endpinid="And Gate-5-in1" pointList="104,60,112,60,112,20,64,20,64,8,72,8" />
+
+</circuit>

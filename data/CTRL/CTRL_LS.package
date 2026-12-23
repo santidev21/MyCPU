@@ -1,0 +1,21 @@
+<!DOCTYPE SimulIDE>
+
+<packageB name="CTRL" pins="15" width="8" height="9" background="" type="None" >
+
+    <pin type="" xpos="-8" ypos="8" angle="180" length="8" id="I4" label="I4" />
+    <pin type="" xpos="-8" ypos="16" angle="180" length="8" id="I5" label="I5" />
+    <pin type="" xpos="-8" ypos="24" angle="180" length="8" id="I6" label="I6" />
+    <pin type="" xpos="-8" ypos="32" angle="180" length="8" id="I7" label="I7" />
+    <pin type="" xpos="-8" ypos="40" angle="180" length="8" id="C" label="C" />
+    <pin type="" xpos="-8" ypos="48" angle="180" length="8" id="Z" label="Z" />
+    <pin type="" xpos="-8" ypos="56" angle="180" length="8" id="CLK" label="CLK" />
+    <pin type="" xpos="-8" ypos="64" angle="180" length="8" id="CLR" label="CLR" />
+    <pin type="" xpos="72" ypos="8" angle="0" length="8" id="T" label="T" />
+    <pin type="" xpos="72" ypos="16" angle="0" length="8" id="FETCH" label="FETCH" />
+    <pin type="" xpos="72" ypos="24" angle="0" length="8" id="AWE" label="AWE" />
+    <pin type="" xpos="72" ypos="32" angle="0" length="8" id="RAMWE" label="RAMWE" />
+    <pin type="" xpos="72" ypos="40" angle="0" length="8" id="OUTWE" label="OUTWE" />
+    <pin type="" xpos="72" ypos="48" angle="0" length="8" id="PCLOAD" label="PCLOAD" />
+    <pin type="" xpos="72" ypos="56" angle="0" length="8" id="HLT" label="HLT" />
+
+</packageB>

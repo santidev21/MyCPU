@@ -1,0 +1,133 @@
+<circuit version="1.1.0-SR2" rev="260411" stepSize="1000000" stepsPS="1000000" NLsteps="100000" reaStep="1000000" animate="0" >
+
+<item itemtype="Subcircuit" CircId="HA-1" mainComp="false" Show_id="true" Show_Val="false" Pos="0,0" rotation="0" hflip="1" vflip="1" label="+1 bit0" idLabPos="28,-20" labelrot="0" valLabPos="-16,20" valLabRot="0"  />
+
+<item itemtype="Subcircuit" CircId="HA-2" mainComp="false" Show_id="true" Show_Val="false" Pos="0,64" rotation="0" hflip="1" vflip="1" label="+1 bit1" idLabPos="28,-20" labelrot="0" valLabPos="-16,20" valLabRot="0"  />
+
+<item itemtype="Subcircuit" CircId="HA-3" mainComp="false" Show_id="true" Show_Val="false" Pos="0,128" rotation="0" hflip="1" vflip="1" label="+1 bit2" idLabPos="28,-20" labelrot="0" valLabPos="-16,20" valLabRot="0"  />
+
+<item itemtype="Subcircuit" CircId="HA-4" mainComp="false" Show_id="true" Show_Val="false" Pos="0,192" rotation="0" hflip="1" vflip="1" label="+1 bit3" idLabPos="28,-20" labelrot="0" valLabPos="-16,20" valLabRot="0"  />
+
+<item itemtype="Tunnel" CircId="Tunnel-5" mainComp="false" Show_id="false" Show_Val="false" Pos="16,-32" rotation="0" hflip="1" vflip="1" label="Tunnel-5" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="INC" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-6" mainComp="false" Show_id="false" Show_Val="false" Pos="-16,8" rotation="0" hflip="1" vflip="1" label="Tunnel-6" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="Q0" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-7" mainComp="false" Show_id="false" Show_Val="false" Pos="-16,72" rotation="0" hflip="1" vflip="1" label="Tunnel-7" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="Q1" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-8" mainComp="false" Show_id="false" Show_Val="false" Pos="-16,136" rotation="0" hflip="1" vflip="1" label="Tunnel-8" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="Q2" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-9" mainComp="false" Show_id="false" Show_Val="false" Pos="-16,200" rotation="0" hflip="1" vflip="1" label="Tunnel-9" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="Q3" IsBus="false" />
+
+<item itemtype="Subcircuit" CircId="MUX4-10" mainComp="false" Show_id="true" Show_Val="false" Pos="176,56" rotation="0" hflip="1" vflip="1" label="SIGTE/SALTO" idLabPos="0,-20" labelrot="0" valLabPos="-16,20" valLabRot="0"  />
+
+<item itemtype="Tunnel" CircId="Tunnel-11" mainComp="false" Show_id="false" Show_Val="false" Pos="160,96" rotation="0" hflip="1" vflip="1" label="Tunnel-11" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="D0" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-12" mainComp="false" Show_id="false" Show_Val="false" Pos="160,104" rotation="0" hflip="1" vflip="1" label="Tunnel-12" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="D1" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-13" mainComp="false" Show_id="false" Show_Val="false" Pos="160,112" rotation="0" hflip="1" vflip="1" label="Tunnel-13" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="D2" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-14" mainComp="false" Show_id="false" Show_Val="false" Pos="160,120" rotation="0" hflip="1" vflip="1" label="Tunnel-14" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="D3" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-15" mainComp="false" Show_id="false" Show_Val="false" Pos="160,128" rotation="0" hflip="1" vflip="1" label="Tunnel-15" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="LOAD" IsBus="false" />
+
+<item itemtype="Subcircuit" CircId="FFD-16" mainComp="false" Show_id="true" Show_Val="false" Pos="328,4" rotation="0" hflip="1" vflip="1" label="FF0" idLabPos="0,-20" labelrot="0" valLabPos="-16,20" valLabRot="0"  />
+
+<item itemtype="Tunnel" CircId="Tunnel-17" mainComp="false" Show_id="false" Show_Val="false" Pos="312,20" rotation="0" hflip="1" vflip="1" label="Tunnel-17" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="CLK" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-18" mainComp="false" Show_id="false" Show_Val="false" Pos="312,28" rotation="0" hflip="1" vflip="1" label="Tunnel-18" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="CLR" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-19" mainComp="false" Show_id="false" Show_Val="false" Pos="384,12" rotation="0" hflip="-1" vflip="1" label="Tunnel-19" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="Q0" IsBus="false" />
+
+<item itemtype="Subcircuit" CircId="FFD-20" mainComp="false" Show_id="true" Show_Val="false" Pos="328,60" rotation="0" hflip="1" vflip="1" label="FF1" idLabPos="0,-20" labelrot="0" valLabPos="-16,20" valLabRot="0"  />
+
+<item itemtype="Tunnel" CircId="Tunnel-21" mainComp="false" Show_id="false" Show_Val="false" Pos="312,76" rotation="0" hflip="1" vflip="1" label="Tunnel-21" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="CLK" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-22" mainComp="false" Show_id="false" Show_Val="false" Pos="312,84" rotation="0" hflip="1" vflip="1" label="Tunnel-22" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="CLR" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-23" mainComp="false" Show_id="false" Show_Val="false" Pos="384,68" rotation="0" hflip="-1" vflip="1" label="Tunnel-23" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="Q1" IsBus="false" />
+
+<item itemtype="Subcircuit" CircId="FFD-24" mainComp="false" Show_id="true" Show_Val="false" Pos="328,116" rotation="0" hflip="1" vflip="1" label="FF2" idLabPos="0,-20" labelrot="0" valLabPos="-16,20" valLabRot="0"  />
+
+<item itemtype="Tunnel" CircId="Tunnel-25" mainComp="false" Show_id="false" Show_Val="false" Pos="312,132" rotation="0" hflip="1" vflip="1" label="Tunnel-25" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="CLK" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-26" mainComp="false" Show_id="false" Show_Val="false" Pos="312,140" rotation="0" hflip="1" vflip="1" label="Tunnel-26" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="CLR" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-27" mainComp="false" Show_id="false" Show_Val="false" Pos="384,124" rotation="0" hflip="-1" vflip="1" label="Tunnel-27" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="Q2" IsBus="false" />
+
+<item itemtype="Subcircuit" CircId="FFD-28" mainComp="false" Show_id="true" Show_Val="false" Pos="328,172" rotation="0" hflip="1" vflip="1" label="FF3" idLabPos="0,-20" labelrot="0" valLabPos="-16,20" valLabRot="0"  />
+
+<item itemtype="Tunnel" CircId="Tunnel-29" mainComp="false" Show_id="false" Show_Val="false" Pos="312,188" rotation="0" hflip="1" vflip="1" label="Tunnel-29" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="CLK" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-30" mainComp="false" Show_id="false" Show_Val="false" Pos="312,196" rotation="0" hflip="1" vflip="1" label="Tunnel-30" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="CLR" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-31" mainComp="false" Show_id="false" Show_Val="false" Pos="384,180" rotation="0" hflip="-1" vflip="1" label="Tunnel-31" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="Q3" IsBus="false" />
+
+<item itemtype="Package" CircId="PC4-32" mainComp="false" Show_id="false" Show_Val="false" Pos="-520,-120" rotation="0" hflip="1" vflip="1" label="PC4" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" SubcType="None" Width="6" Height="9" Name="PC4" Package_File="PC4_LS.package" Background="" Logic_Symbol="true" />
+
+<item itemtype="Connector" uid="Connector-1" startpinid="HA-1-CI" endpinid="Tunnel-5-pin" pointList="24,-8,24,-32,16,-32" />
+
+<item itemtype="Connector" uid="Connector-2" startpinid="HA-1-CO" endpinid="HA-2-CI" pointList="24,48,24,56" />
+
+<item itemtype="Connector" uid="Connector-3" startpinid="HA-2-CO" endpinid="HA-3-CI" pointList="24,112,24,120" />
+
+<item itemtype="Connector" uid="Connector-4" startpinid="HA-3-CO" endpinid="HA-4-CI" pointList="24,176,24,184" />
+
+<item itemtype="Connector" uid="Connector-5" startpinid="HA-1-A" endpinid="Tunnel-6-pin" pointList="-8,8,-16,8" />
+
+<item itemtype="Connector" uid="Connector-6" startpinid="HA-2-A" endpinid="Tunnel-7-pin" pointList="-8,72,-16,72" />
+
+<item itemtype="Connector" uid="Connector-7" startpinid="HA-3-A" endpinid="Tunnel-8-pin" pointList="-8,136,-16,136" />
+
+<item itemtype="Connector" uid="Connector-8" startpinid="HA-4-A" endpinid="Tunnel-9-pin" pointList="-8,200,-16,200" />
+
+<item itemtype="Connector" uid="Connector-9" startpinid="MUX4-10-B0" endpinid="Tunnel-11-pin" pointList="168,96,160,96" />
+
+<item itemtype="Connector" uid="Connector-10" startpinid="MUX4-10-B1" endpinid="Tunnel-12-pin" pointList="168,104,160,104" />
+
+<item itemtype="Connector" uid="Connector-11" startpinid="MUX4-10-B2" endpinid="Tunnel-13-pin" pointList="168,112,160,112" />
+
+<item itemtype="Connector" uid="Connector-12" startpinid="MUX4-10-B3" endpinid="Tunnel-14-pin" pointList="168,120,160,120" />
+
+<item itemtype="Connector" uid="Connector-13" startpinid="MUX4-10-S" endpinid="Tunnel-15-pin" pointList="168,128,160,128" />
+
+<item itemtype="Connector" uid="Connector-14" startpinid="HA-2-S" endpinid="MUX4-10-A1" pointList="56,72,168,72" />
+
+<item itemtype="Connector" uid="Connector-15" startpinid="HA-3-S" endpinid="MUX4-10-A2" pointList="56,136,80,136,80,80,168,80" />
+
+<item itemtype="Connector" uid="Connector-16" startpinid="HA-4-S" endpinid="MUX4-10-A3" pointList="56,200,88,200,88,88,168,88" />
+
+<item itemtype="Connector" uid="Connector-17" startpinid="HA-1-S" endpinid="MUX4-10-A0" pointList="56,8,96,8,96,64,168,64" />
+
+<item itemtype="Connector" uid="Connector-18" startpinid="FFD-16-CLK" endpinid="Tunnel-17-pin" pointList="320,20,312,20" />
+
+<item itemtype="Connector" uid="Connector-19" startpinid="FFD-16-CLR" endpinid="Tunnel-18-pin" pointList="320,28,312,28" />
+
+<item itemtype="Connector" uid="Connector-20" startpinid="FFD-16-Q" endpinid="Tunnel-19-pin" pointList="376,12,384,12" />
+
+<item itemtype="Connector" uid="Connector-21" startpinid="FFD-20-CLK" endpinid="Tunnel-21-pin" pointList="320,76,312,76" />
+
+<item itemtype="Connector" uid="Connector-22" startpinid="FFD-20-CLR" endpinid="Tunnel-22-pin" pointList="320,84,312,84" />
+
+<item itemtype="Connector" uid="Connector-23" startpinid="FFD-20-Q" endpinid="Tunnel-23-pin" pointList="376,68,384,68" />
+
+<item itemtype="Connector" uid="Connector-24" startpinid="FFD-24-CLK" endpinid="Tunnel-25-pin" pointList="320,132,312,132" />
+
+<item itemtype="Connector" uid="Connector-25" startpinid="FFD-24-CLR" endpinid="Tunnel-26-pin" pointList="320,140,312,140" />
+
+<item itemtype="Connector" uid="Connector-26" startpinid="FFD-24-Q" endpinid="Tunnel-27-pin" pointList="376,124,384,124" />
+
+<item itemtype="Connector" uid="Connector-27" startpinid="FFD-28-CLK" endpinid="Tunnel-29-pin" pointList="320,188,312,188" />
+
+<item itemtype="Connector" uid="Connector-28" startpinid="FFD-28-CLR" endpinid="Tunnel-30-pin" pointList="320,196,312,196" />
+
+<item itemtype="Connector" uid="Connector-29" startpinid="FFD-28-Q" endpinid="Tunnel-31-pin" pointList="376,180,384,180" />
+
+<item itemtype="Connector" uid="Connector-30" startpinid="MUX4-10-Y0" endpinid="FFD-16-D" pointList="232,64,248,64,248,12,320,12" />
+
+<item itemtype="Connector" uid="Connector-31" startpinid="MUX4-10-Y1" endpinid="FFD-20-D" pointList="232,72,256,72,256,68,320,68" />
+
+<item itemtype="Connector" uid="Connector-32" startpinid="MUX4-10-Y3" endpinid="FFD-28-D" pointList="232,88,264,88,264,180,320,180" />
+
+<item itemtype="Connector" uid="Connector-33" startpinid="MUX4-10-Y2" endpinid="FFD-24-D" pointList="232,80,272,80,272,124,320,124" />
+
+</circuit>
